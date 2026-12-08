@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadBookingDetails()">
+
+<div class="background-overlay">
+
+<nav class="navbar">
+    <h2 class="logo">FarmShare</h2>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="equipment_list.html">Equipment</a></li>
+    </ul>
+</nav>
+
+<div class="form-container">
+    <h2>Confirm Booking</h2>
+
+    <p id="equipInfo"></p>
+
+    <input id="bookDays" type="number" placeholder="Number of Days">
+
+    <button class="btn" onclick="confirmBooking()">Confirm Booking</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

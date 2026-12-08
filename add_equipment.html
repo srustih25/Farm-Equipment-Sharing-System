@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Add Equipment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-overlay">   <!-- OPEN TAG — keep open -->
+
+    <nav class="navbar">
+        <h2 class="logo">FarmShare</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="equipment_list.html">Equipment List</a></li>
+        </ul>
+    </nav>
+
+    <div class="form-container">
+        <h2>Add Equipment</h2>
+
+        <input id="equipName" placeholder="Equipment Name">
+        <input id="equipLocation" placeholder="Location">
+        <input id="equipPrice" type="number" placeholder="Price per Day">
+        <textarea id="equipDesc" placeholder="Description"></textarea>
+
+        <label>Upload Equipment Photo:</label>
+        <input id="equipPhoto" type="file" accept="image/*">
+
+        <button class="btn" onclick="addEquipment()">Add Equipment</button>
+    </div>
+
+</div> <!-- CLOSING TAG MUST BE HERE ONLY -->
+
+<script src="script.js"></script>
+</body>
+</html>
